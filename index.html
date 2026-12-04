@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EL Embalagens</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- navegação -->
+  <header>
+    <h1>EL Embalagens</h1>
+    <nav>
+      <a href="#inicio">Página Principal</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#localizacao">Localização</a>
+      <a href="#contato">Fale Conosco</a>
+    </nav>
+  </header>
+  <!-- inicio -->
+  <section id="inicio">
+    <div class="inicio">
+      <div class="foto" style="flex: 1; max-width: 400px; height: 360px; overflow: hidden; border-radius: 20px;">
+        <img src="WhatsApp Image 2026-12-03 at 17.06.07 (1).jpeg" alt="Fachada da EL Embalagens" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+      </div>
+      <div class="texto">
+        <h2>Bem-vindo à EL Embalagens</h2>
+        <p class="destaque">Além de embalagens, temos uma semi adega completa e um mini mercadinho.</p>
+        <p>A EL Embalagens fica no Jardim Bananal, na Rua Coronel Ezequiel. Atendemos os moradores da região com embalagens, bebidas geladas e itens de mercado.</p>
+        <p>O comércio é do Sr. Oame Gonçalves Dantas, que mantém um atendimento próximo com os vizinhos do bairro.</p>
+        <a class="botao" href="#servicos">Ver serviços</a>
+        <a class="botao botao-claro" href="#localizacao">Como chegar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- serviços -->
+  <section id="servicos">
+    <h2>Serviços</h2>
+    <div class="cartoes">
+      <div class="cartao">
+        <h3>📦 Embalagens</h3>
+        <p>Caixas, sacolas, plásticos e itens de acondicionamento para quem vende, entrega ou guarda.</p>
+      </div>
+      <div class="cartao">
+        <h3>🥤 Semi adega</h3>
+        <p>Refrigerantes, cervejas e bebidas em geral.</p>
+      </div>
+      <div class="cartao">
+        <h3>🛒 Mini mercadinho</h3>
+        <p>Itens do dia a dia, pertinho de casa.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- localização -->
+  <section id="localizacao">
+    <h2>Localização</h2>
+    <p>Rua Coronel Ezequiel, Jardim Bananal</p>
+    <iframe src="https://www.google.com/maps?q=Rua+Coronel+Ezequiel,+Jardim+Bananal,+Guarulhos&output=embed"
+            title="Mapa da EL Embalagens"></iframe>
+  </section>
+
+  <!-- fale conosco -->
+  <section id="contato">
+    <h2>Fale Conosco</h2>
+
+    <form action="grava.jsp" method="post">
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" name="txtnome" required>
+
+      <label for="telefone">Telefone</label>
+      <input type="text" id="telefone" name="txttelefone">
+
+      <label for="categoria">Situação</label>
+      <select id="categoria" name="txtcategoria" required>
+        <option value="">Escolha o assunto</option>
+        <option>Orçamento</option>
+        <option>Dúvidas</option>
+        <option>Produtos</option>
+        <option>Amostras</option>
+        <option>Suporte / Pós-venda</option>
+      </select>
+
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" name="txtmensagem" rows="5" required></textarea>
+
+      <button class="botao" type="submit">Enviar mensagem</button>
+    </form>
+
+    <h3>Horário de funcionamento</h3>
+    <p>Segunda a sábado: 9h às 17h<br>Domingo: 9h às 13h</p>
+
+    <h3>Telefone / WhatsApp</h3>
+    <p>(11) 98065-6815</p>
+  </section>
+
+  <!-- Rodápe -->
+  <footer>
+    Desenvolvido por Lucas Gonçalves Dantas, Guilherme Silva de Souza e Thayron Vinicius Ramos de Freitas
+  </footer>
+
+</body>
+</html>
